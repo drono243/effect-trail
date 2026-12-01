@@ -1,0 +1,10 @@
+{
+  "name": "Aetheris",
+  "description": "Real-time AI hand tracking visual effects studio with gesture-controlled particle physics, 8 luminous presets, and intelligent performance analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
